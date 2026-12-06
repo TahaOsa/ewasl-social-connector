@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ewasl-social-connector",
+  "version": "0.1.0",
+  "description": "Connect Grok Bot to an eWasl workspace to view permitted social accounts, publishing calendars, and organic analytics.",
+  "author": {
+    "name": "eWasl",
+    "url": "https://ewasl.com"
+  },
+  "homepage": "https://ewasl.com",
+  "license": "MIT",
+  "keywords": ["social-media", "calendar", "analytics"]
+}
